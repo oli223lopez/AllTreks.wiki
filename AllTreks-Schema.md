@@ -27,7 +27,7 @@
 | `lat`             | float     | not null                  |
 | `long`            | float     | not null                  |
 | `route_type`      | string    | not null                  |
-| `national_park_id`| integer   | null, indexed, foreign key|
+| `national_park_id`| integer   | indexed, foreign key      |
 | `created_at`      | date      | not null                  |
 | `updated_at`      | date      | not null                  |
 * index on `name`
