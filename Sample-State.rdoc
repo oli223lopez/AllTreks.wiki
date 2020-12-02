@@ -1,0 +1,192 @@
+
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: 'Dogmeat',
+        email: 'dummyemail@gmail.com'
+      },
+      2: {
+        id: 2,
+          username: 'Heeeeeeemaaaannnnnnn01',
+          email: 'notafakeemail@aim.com'
+      },
+      3: {
+        id: 3,
+          username: 'true_neutral23',
+          email: 'somerandomemail@gmail.com'
+      }
+
+    },
+
+
+    hikes: { 
+      1: {
+        id: 1,
+        name: "Breakneck Ridge",
+        description: "A great place to conquer your fears ",
+        length: 3.2,
+        difficulty: "hard",
+        elevation_gain: 1250,
+        lat: 41.4597,
+        long: 73.9589,
+        route_type: "Loop",
+
+      },
+
+      2: {
+        id: 2,
+        name: "Static Peak",
+        description: "Hike here to feel closer to the clouds",
+        length: 16.8,
+        difficulty: "hard",
+        elevation_gain: 5423,
+        lat: 43.6827,
+        long: 110.8160,
+        route_type: "Out and Back",
+        national_park_id: 1
+
+      },
+
+      3: {
+        id: 3,
+        name: "Grinelle Glacier and Wing Lookout",
+        description: "Drink some purified glacier water ontop while gazing upon the beautiful glaciers of Montana",
+        length: 13.8,
+        difficulty: "hard",
+        elevation_gain: 3015,
+        lat: 48.7524,
+        long: 113.7285,
+        route_type: "Out and Back",
+        national_park_id: 2
+
+      }
+    }
+    national_parks:{
+      1: {
+        id: 1,
+        name: "Glacier National Park",
+        size: 1000000,
+        description: "A truly remarkable national park with hikes fit for any hiker",
+        state: "Montana",
+        country: "United States of America",
+        lat: 48.7596,
+        long: 113.7870
+      },
+      2: {
+        id: 2,
+        name: "Grand Teton National Park",
+        size: 310000,
+          description: "The park is named after the Grand Teton, the tallest mountain in the Teton Range- 13,770 feet (4,197 m). ",
+        state: "Wyoming",
+        country: "United States of America",
+        lat: 48.7596,
+        long: 113.7870
+      }
+
+      3: {
+        id: 3,
+        name: "Yellowstone National Park",
+        size: 2221766,
+          description: "Yellowstone National Park is America's first national park.",
+        state: "Wyoming",
+        country: "United States of America",
+        lat: 44.4280,
+        long: 110.5885
+      }
+      
+
+    }
+
+
+    reviews:{
+
+      1:{
+        id: 1,
+        description: "This trail was magnificent! Beautiful views every step along the way 10/10 would hike again"
+        rating: 4,
+        hikes_id: 3,
+        users_id: 2
+      }
+      2: {
+        id: 2,
+        description: "My first hike ever was here and ever since I've been in love with hiking."
+        rating: 5,
+        hikes_id: 1,
+        users_id: 3
+      }
+
+      3: {
+        id: 3,
+        description: "almost died here which means I had a fantastic time"
+        rating: 5,
+        hikes_id: 2,
+        users_id: 1
+      }
+
+
+    }
+
+    photos:{
+      1: {
+        id: 1,
+        caption: "you can really see how the glacier shaped the mountains"
+        hikes_id: 2,
+        users_id: 3
+      }
+      2: {
+        id: 2,
+        caption: "Yes, it's a basic flagpole pic, do you wanna fight about it?"
+        hikes_id: 1,
+        users_id: 2
+      }
+      3: {
+        id: 3,
+        caption: "cute little mountain goats running up the side of a mountain"
+        hikes_id: 3,
+        users_id: 1
+      }
+
+    }
+
+
+    tags: {
+
+      1: {
+        id: 1,
+        tag: "rock scrambles",
+        hikes_id: 1,
+        users_id: 1
+      }
+      2: {
+        id: 2,
+        tag: "beautiful views",
+        hikes_id: 1,
+        users_id: 1
+      }
+      3: {
+        id: 3,
+        tag: "amature rock climbing",
+        hikes_id: 1,
+        users_id: 1
+      }
+      4: {
+        id: 4,
+        tag: "",hiking
+        hikes_id: 1,
+        users_id: 1
+      }
+    }
+
+  },
+  session: {
+    currentUser: 1
+  },
+  ui: {
+    modalOpen: true
+  },
+  errors: {
+    userErrors: [],
+      sessionErrors: [],
+        postErrors: []
+  }
