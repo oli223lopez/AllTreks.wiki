@@ -25,9 +25,9 @@
 
 ### 'reviews'
 * `GET /api/users/:userId/reviews` - return reviews
-* POST `/api/reviews` - create review
-* PATCH `/api/reviews/:id` - edit existing review
-* DELETE `/api/reviews/:id` - delete existing review
+* `POST /api/reviews` - create review
+* `PATCH /api/reviews/:id` - edit existing review
+* `DELETE /api/reviews/:id` - delete existing review
 
 
 
