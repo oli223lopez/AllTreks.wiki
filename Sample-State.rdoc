@@ -30,7 +30,7 @@
         elevation_gain: 1250,
         lat: 41.4597,
         long: 73.9589,
-        route_type: "Loop",
+        routeType: "Loop",
 
       },
 
@@ -43,8 +43,8 @@
         elevation_gain: 5423,
         lat: 43.6827,
         long: 110.8160,
-        route_type: "Out and Back",
-        national_park_id: 1
+        routeType: "Out and Back",
+        nationalParkId: 1
 
       },
 
@@ -58,11 +58,11 @@
         lat: 48.7524,
         long: 113.7285,
         route_type: "Out and Back",
-        national_park_id: 2
+        nationalParkId: 2
 
       }
     }
-    national_parks:{
+    nationalParks:{
       1: {
         id: 1,
         name: "Glacier National Park",
@@ -105,23 +105,23 @@
         id: 1,
         description: "This trail was magnificent! Beautiful views every step along the way 10/10 would hike again"
         rating: 4,
-        hikes_id: 3,
-        users_id: 2
+        hikesId: 3,
+        usersId: 2
       }
       2: {
         id: 2,
         description: "My first hike ever was here and ever since I've been in love with hiking."
         rating: 5,
-        hikes_id: 1,
-        users_id: 3
+        hikesId: 1,
+        usersId: 3
       }
 
       3: {
         id: 3,
         description: "almost died here which means I had a fantastic time"
         rating: 5,
-        hikes_id: 2,
-        users_id: 1
+        hikesId: 2,
+        usersId: 1
       }
 
 
@@ -131,20 +131,20 @@
       1: {
         id: 1,
         caption: "you can really see how the glacier shaped the mountains"
-        hikes_id: 2,
-        users_id: 3
+        hikesId: 2,
+        usersId: 3
       }
       2: {
         id: 2,
         caption: "Yes, it's a basic flagpole pic, do you wanna fight about it?"
-        hikes_id: 1,
-        users_id: 2
+        hikesId: 1,
+        usersId: 2
       }
       3: {
         id: 3,
         caption: "cute little mountain goats running up the side of a mountain"
-        hikes_id: 3,
-        users_id: 1
+        hikesId: 3,
+        usersId: 1
       }
 
     }
@@ -155,26 +155,26 @@
       1: {
         id: 1,
         tag: "rock scrambles",
-        hikes_id: 1,
-        users_id: 1
+        hikesId: 1,
+        usersId: 1
       }
       2: {
         id: 2,
         tag: "beautiful views",
-        hikes_id: 1,
-        users_id: 1
+        hikesId: 1,
+        usersId: 1
       }
       3: {
         id: 3,
         tag: "amature rock climbing",
-        hikes_id: 1,
-        users_id: 1
+        hikesId: 1,
+        usersId: 1
       }
       4: {
         id: 4,
         tag: "",hiking
-        hikes_id: 1,
-        users_id: 1
+        hikesId: 1,
+        usersId: 1
       }
     }
 
