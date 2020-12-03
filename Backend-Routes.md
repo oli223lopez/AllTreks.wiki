@@ -23,7 +23,7 @@
 * `POST /api/photos` - create photos
 * `DELETE /api/photos/:id` - delete photos
 
-### 'reviews'
+### `reviews`
 * `GET /api/users/:userId/reviews` - return reviews
 * `POST /api/reviews` - create review
 * `PATCH /api/reviews/:id` - edit existing review
