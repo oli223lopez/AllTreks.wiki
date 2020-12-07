@@ -24,8 +24,6 @@
 | `length`          | integer   | not null                  |
 | `difficulty`      | string    | not null                  |
 | `elevation_gain`  | integer   | not null                  |
-| `lat`             | float     | not null                  |
-| `long`            | float     | not null                  |
 | `route_type`      | string    | not null                  |
 | `national_park_id`| integer   | indexed, foreign key      |
 | `created_at`      | date      | not null                  |
@@ -66,6 +64,18 @@
 * index on `national_parks_id`
 * `hikes_id` refers to `Hikes` table
 * `national_parks_id` refers to `National Parks` table
+
+
+## **`Locations`**
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| `id`            | integer   | not null, primary key     |
+| `lat`           | float     | not null                  |
+| `long`          | float     | not null                  |
+| `hikes_id`      | integer   | not null, indexed, foreign key |
+* index on `hikes_id`
+* `hikes_id` refers to the `Hikes` table
+
 
 
 ## **`Photos`**
