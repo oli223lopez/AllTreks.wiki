@@ -7,24 +7,24 @@
 ### 2. User creation/authentication (2 days)
 * Users can sign up, log in, and log out.
 * Users can use a demo login to test the site.
-* Users cannot use certain features without logging in (leaving reviews, uploading photos)
+* Users cannot use certain features without logging in (leaving reviews, uploading photos, liking hikes/national parks)
 
-### 3. Hikes Show Pages(2 days)
+### 3. Hikes/National Parks Show Pages(2 days)
 * Users can see details pertaining to the hike selected
 * Users can see a map of the trail
 * Users can click for driving directions to the trailhead
-* Users can see reviews and photos made by other users for this hike
 
-### 4. National Parks Index Page(2 days)
-* Users can see details pertaining to the national park
-* Users can view a list of hiking trails within that national park
-* Users can use a filter to narrow down hikes within the list
+### 4. Reviews(2 days)
+* Users can see reviews on the hikes
+* Users can create reviews on hikes
+* Users can edit previously made reviews
+* Users can delete previously made reviews
 
 ### 5. User's Profile Page(2 days)
 * Users can view and update a profile page for their account
-* Users can create, edit and delete reviews on hikes and national parks
-* Users can upload photos or hikes
-* Users can like hikes and national parks 
+* Users can see all their reviews posted with a link to the hike
+* Users can see all the photos posted with a link to hike
+* Users can see liked hikes and national parks 
 
 ### 6. Search Bar(2 days)
 * Users can use a text search to find hikes or national parks
