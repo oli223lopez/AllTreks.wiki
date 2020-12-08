@@ -31,8 +31,6 @@
         length: 3.2,
         difficulty: "hard",
         elevation_gain: 1250,
-        lat: 41.4597,
-        long: 73.9589,
         routeType: "Loop",
         hikePic: 'breakneck.jpeg`
       },
@@ -44,8 +42,6 @@
         length: 16.8,
         difficulty: "hard",
         elevation_gain: 5423,
-        lat: 43.6827,
-        long: 110.8160,
         routeType: "Out and Back",
         nationalParkId: 1,
         hikePic: 'static_peak.jpeg'
@@ -59,8 +55,6 @@
         length: 13.8,
         difficulty: "hard",
         elevation_gain: 3015,
-        lat: 48.7524,
-        long: 113.7285,
         route_type: "Out and Back",
         nationalParkId: 2
         hikePic: 'glacier.jpeg'
@@ -75,7 +69,8 @@
         state: "Montana",
         country: "United States of America",
         lat: 48.7596,
-        long: 113.7870
+        long: 113.7870,
+        nationalParkPic: 'glacier_national_park.jpeg'
         
       },
       2: {
@@ -86,7 +81,8 @@
         state: "Wyoming",
         country: "United States of America",
         lat: 48.7596,
-        long: 113.7870
+        long: 113.7870,
+        nationalParkPic: 'grand_teton_national_park.jpeg'
       }
 
       3: {
@@ -97,10 +93,9 @@
         state: "Wyoming",
         country: "United States of America",
         lat: 44.4280,
-        long: 110.5885
+        long: 110.5885,
+        nationalParkPic: 'yellow_national_park.jpeg'
       }
-      
-
     }
 
 
@@ -182,6 +177,27 @@
         usersId: 1
       }
     }
+    
+    locations: {
+      1: {
+        id: 1,
+        lat: 41.4597,
+        long: 73.9589,
+        hikeId: 1
+      },
+      2: {
+        id: 2,
+        lat: 41.4597,
+        long: 73.9589,
+        hikeId: 2
+      },
+      3: {
+        id: 3,
+        lat: 41.4597,
+        long: 73.9589,
+        hikeId: 3
+      }
+
 
   },
   session: {
