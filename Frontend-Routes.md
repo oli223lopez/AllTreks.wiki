@@ -1,35 +1,35 @@
 * `/`
-> * home
+   *  home
 
 * `/login`
-> * sessionForm
+   * sessionForm
 
 * `/SignUp`
-> * sessionForm
+   * sessionForm
 * `/Hike/:hikesID`
-> * `HikeComponent`
->>  * `ReviewForm`
-> > * `ReviewFeed`
-> > * `ReviewItem`
+   * `HikeComponent`
+      * `ReviewForm`
+      * `ReviewFeed`
+      * `ReviewItem`
 
 * `/NationalPark/:nationalParkId`
-> * `NationalParkComponent`
-> * `HikeIndex`
-> > * `HikeIndexItem`
+   * `NationalParkComponent`
+   * `HikeIndex`
+     * `HikeIndexItem`
 
 * `/my/profile/:id`
-> * `ProfileComponent`
+   * `ProfileComponent`
 
 * `/my/profile/reviews`
-> * `ReviewFeed`
-> > * `ReviewItem`
+   * `ReviewFeed`
+     * `ReviewItem`
 
 * `/my/profile/photos`
-> * `PhotoFeed`
-> > * `PhotoItem`
+   * `PhotoFeed`
+     * `PhotoItem`
 
 * `/my/profile/edit`
-> * `ProfileForm`
+   * `ProfileForm`
 
 * `/my/review/:id/edit`
-> * `ReviewForm`
+   * `ReviewForm`
