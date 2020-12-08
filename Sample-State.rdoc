@@ -4,17 +4,20 @@
       1: {
         id: 1,
         username: 'Dogmeat',
-        email: 'dummyemail@gmail.com'
+        email: 'dummyemail@gmail.com',
+        profilePic: 'defaultPic.jpeg'
       },
       2: {
         id: 2,
           username: 'Heeeeeeemaaaannnnnnn01',
-          email: 'notafakeemail@aim.com'
+          email: 'notafakeemail@aim.com',
+          profilePic: 'guyOnAMountain.jpeg'
       },
       3: {
         id: 3,
           username: 'true_neutral23',
-          email: 'somerandomemail@gmail.com'
+          email: 'somerandomemail@gmail.com',
+          profilePic: 'oliverlopez.jpeg'
       }
 
     },
@@ -31,7 +34,7 @@
         lat: 41.4597,
         long: 73.9589,
         routeType: "Loop",
-
+        hikePic: 'breakneck.jpeg`
       },
 
       2: {
@@ -44,7 +47,8 @@
         lat: 43.6827,
         long: 110.8160,
         routeType: "Out and Back",
-        nationalParkId: 1
+        nationalParkId: 1,
+        hikePic: 'static_peak.jpeg'
 
       },
 
@@ -59,7 +63,7 @@
         long: 113.7285,
         route_type: "Out and Back",
         nationalParkId: 2
-
+        hikePic: 'glacier.jpeg'
       }
     }
     nationalParks:{
@@ -72,6 +76,7 @@
         country: "United States of America",
         lat: 48.7596,
         long: 113.7870
+        
       },
       2: {
         id: 2,
